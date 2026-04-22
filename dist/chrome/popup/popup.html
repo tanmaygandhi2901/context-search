@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self';">
+  <title>Context Search</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="popup-header">
+      <img src="../icons/icon48.png" alt="" width="24" height="24">
+      <span class="popup-title">Context Search</span>
+    </div>
+
+    <div class="popup-row">
+      <span class="popup-label">Extension</span>
+      <label class="toggle">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="popup-divider"></div>
+
+    <div id="statusArea">
+      <div class="popup-row">
+        <span class="popup-label">Provider</span>
+        <span class="popup-value" id="providerName">Not configured</span>
+      </div>
+      <div class="popup-row">
+        <span class="popup-label">API Key</span>
+        <span class="popup-value" id="apiKeyMask">Not set</span>
+      </div>
+    </div>
+
+    <div id="setupNotice" class="notice" hidden>
+      <p>Set up your AI provider to get started.</p>
+    </div>
+
+    <button id="settingsBtn" class="settings-btn">Open Settings</button>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

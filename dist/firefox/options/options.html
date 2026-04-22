@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self';">
+  <title>Context Search — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <img src="../icons/icon48.png" alt="" width="32" height="32">
+        <h1>Context Search</h1>
+      </div>
+      <p class="subtitle">Configure your AI provider to start looking up words in context.</p>
+    </header>
+
+    <form id="settingsForm" autocomplete="off">
+      <section class="card">
+        <h2>AI Provider</h2>
+
+        <label class="field-label" for="provider">Provider</label>
+        <select id="provider" required>
+          <option value="">Select a provider...</option>
+          <option value="gemini">Google Gemini (free tier available)</option>
+          <option value="openai">OpenAI</option>
+          <option value="anthropic">Anthropic Claude</option>
+          <option value="groq">Groq (free tier available)</option>
+        </select>
+
+        <label class="field-label" for="model">Model</label>
+        <select id="model" required>
+          <option value="">Select a provider first</option>
+        </select>
+
+        <label class="field-label" for="apiKey">API Key</label>
+        <div class="key-field">
+          <input type="password" id="apiKey" placeholder="Enter your API key" required>
+          <button type="button" id="toggleKey" class="icon-btn" aria-label="Show API key" title="Show/hide key">
+            <svg id="eyeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+        <p class="help-text" id="keyHelp"></p>
+
+        <div class="btn-row">
+          <button type="button" id="testBtn" class="btn btn-secondary" disabled>Test Connection</button>
+          <button type="submit" id="saveBtn" class="btn btn-primary">Save Settings</button>
+        </div>
+
+        <div id="status" class="status" hidden></div>
+      </section>
+
+      <section class="card">
+        <h2>How to get an API key</h2>
+        <div class="help-grid">
+          <div class="help-item">
+            <strong>Google Gemini</strong>
+            <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Get free API key →</a>
+          </div>
+          <div class="help-item">
+            <strong>OpenAI</strong>
+            <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">Get API key →</a>
+          </div>
+          <div class="help-item">
+            <strong>Anthropic</strong>
+            <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Get API key →</a>
+          </div>
+          <div class="help-item">
+            <strong>Groq</strong>
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Get free API key →</a>
+          </div>
+        </div>
+      </section>
+    </form>
+  </div>
+
+  <script src="options.js" type="module"></script>
+</body>
+</html>

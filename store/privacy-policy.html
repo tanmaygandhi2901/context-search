@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Context Search — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1f2937; background: #f9fafb; line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 640px; margin: 48px auto; padding: 0 24px; }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: #6b7280; margin-bottom: 32px; }
+    h2 { font-size: 18px; font-weight: 600; margin-top: 28px; margin-bottom: 8px; }
+    p, ul { font-size: 15px; margin-bottom: 14px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    a { color: #4f46e5; }
+    .highlight {
+      background: #eef2ff; border-left: 3px solid #4f46e5;
+      padding: 12px 16px; border-radius: 6px; margin: 16px 0;
+      font-size: 14px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111827; color: #e5e7eb; }
+      .highlight { background: #1e1b4b; border-color: #818cf8; }
+      .updated { color: #9ca3af; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: April 4, 2026</p>
+
+    <div class="highlight">
+      <strong>The short version:</strong> Context Search does not collect, store, or transmit any personal data. It has no servers, no analytics, and no tracking. Your API key and settings stay in your browser.
+    </div>
+
+    <h2>What data does Context Search access?</h2>
+    <p>When you select text on a webpage and click the Context Search icon, the extension reads:</p>
+    <ul>
+      <li>The text you selected (up to 500 characters)</li>
+      <li>The surrounding paragraph text for context (up to 1,500 characters)</li>
+      <li>The page title (to help the AI understand the topic)</li>
+    </ul>
+    <p>This data is used solely to generate a definition and is never stored, logged, or cached.</p>
+
+    <h2>Where is the data sent?</h2>
+    <p>The selected text and context are sent to the AI provider you chose in your settings — and only to that provider. The supported providers are:</p>
+    <ul>
+      <li>Google Gemini (generativelanguage.googleapis.com)</li>
+      <li>OpenAI (api.openai.com)</li>
+      <li>Anthropic (api.anthropic.com)</li>
+      <li>Groq (api.groq.com)</li>
+    </ul>
+    <p>No data is sent to any other server. The extension has no backend, no analytics services, and no third-party integrations.</p>
+
+    <h2>API keys</h2>
+    <p>Your API key is stored locally in your browser's extension storage (<code>chrome.storage.local</code>) and never leaves the current device. It is only used by the extension's background service worker to authenticate requests to your chosen AI provider. The API key is never exposed to webpage content, never transmitted to any server other than the provider you selected, and never logged.</p>
+
+    <h2>Data collection</h2>
+    <p>Context Search collects <strong>zero</strong> user data. Specifically:</p>
+    <ul>
+      <li>No personal information</li>
+      <li>No browsing history</li>
+      <li>No cookies</li>
+      <li>No analytics or telemetry</li>
+      <li>No usage statistics</li>
+      <li>No crash reports</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <p>The only third-party services involved are the AI providers you explicitly configure. Each provider has their own privacy policy governing how they handle API requests:</p>
+    <ul>
+      <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google Gemini API Terms</a></li>
+      <li><a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI Privacy Policy</a></li>
+      <li><a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
+      <li><a href="https://groq.com/privacy-policy/" target="_blank" rel="noopener">Groq Privacy Policy</a></li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p>The extension requests only the minimum permissions necessary:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your settings (provider, model, API key, enabled/disabled state) locally on your device</li>
+      <li><strong>Host permissions</strong> — to connect to the four AI provider API domains listed above</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>If this privacy policy is updated, the changes will be reflected here with an updated date. Since Context Search collects no data, meaningful changes are unlikely.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, you can open an issue on the project's GitHub repository.</p>
+  </div>
+</body>
+</html>
